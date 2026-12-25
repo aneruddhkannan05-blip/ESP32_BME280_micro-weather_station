@@ -1,4 +1,4 @@
-This repository contains a program that demonstrates how to develop a micro-weather station using an ESP32 and a BME280.<br> The micro-weather station can track changes in atmospheric weather conditions over time.<br>
+This repository contains a program that demonstrates how to develop a micro-weather station using an ESP32 and a BME280. The micro-weather station can track changes in atmospheric weather conditions over time.<br>
 
 Hardware and Wiring:
 
