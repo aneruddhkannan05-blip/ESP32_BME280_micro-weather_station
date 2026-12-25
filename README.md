@@ -4,15 +4,15 @@ Hardware and Wiring:
 
 embedded system: ESP32
 sensor: BME280
-Enclosure: 3D-printed Stevenson shield (see hardware/Stevenson shield folder)
+enclosure: 3D-printed Stevenson shield (see hardware/Stevenson shield folder)
 wiring: see hardware/wiring.md for exact wiring
 
 Setup:
 
 1. Obtain an ESP32, a BME280, a small breadboard, jumper wires, and the 3D-printed Stevenson shield.
-[2. Download Thonny](https://thonny.org/)
-3. Flash MicroPython onto ESP32.
-4. Copy the python files (BME280.py and boot.py) inside the src folder to the ESP32.
+2. Download Thonny: https://thonny.org/
+3. Flash MicroPython onto the ESP32.
+4. Copy the Python files (`BME280.py` and `boot.py`) inside the src folder to the ESP32.
 5. Follow instructions for wiring the ESP32 to the BME280.
 6. Connect the micro-weather station to your laptop and run boot.py.
 
