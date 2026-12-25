@@ -1,4 +1,4 @@
-This repository contains a program that demonstrates how to develop a micro-weather station using an ESP32 and a BME280. The micro-weather station can track changes in atmospheric weather conditions over time.
+This repository contains a program that demonstrates how to develop a micro-weather station using an ESP32 and a BME280.\ The micro-weather station can track changes in atmospheric weather conditions over time.\
 
 Hardware and Wiring:
 
@@ -7,7 +7,7 @@ sensor: BME280 \
 enclosure: 3D-printed Stevenson shield (see hardware/Stevenson shield folder) \
 wiring: see hardware/wiring.md for exact wiring \
 
-Setup:
+Setup:\
 
 1. Obtain an ESP32, a BME280, a small breadboard, jumper wires, and the 3D-printed Stevenson shield.
 2. Download Thonny: https://thonny.org/
@@ -18,8 +18,8 @@ Setup:
 
 Current Status and Caveats:
 
-Working: temperature/humidity/feels-like temperature
-Gaps: pressure commented out due to scaling issues on graph
+Working: temperature/humidity/feels-like temperature\
+Gaps: pressure commented out due to scaling issues on graph\
 
 Acknowledgements and License:
 See ACKNOWLEDGEMENTS.md and LICENSE 
