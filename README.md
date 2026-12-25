@@ -2,10 +2,10 @@ This repository contains a program that demonstrates how to develop a micro-weat
 
 Hardware and Wiring:
 
-embedded system: ESP32
-sensor: BME280
-enclosure: 3D-printed Stevenson shield (see hardware/Stevenson shield folder)
-wiring: see hardware/wiring.md for exact wiring
+embedded system: ESP32 \
+sensor: BME280 \
+enclosure: 3D-printed Stevenson shield (see hardware/Stevenson shield folder) \
+wiring: see hardware/wiring.md for exact wiring \
 
 Setup:
 
