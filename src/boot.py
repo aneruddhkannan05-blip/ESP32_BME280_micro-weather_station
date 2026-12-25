@@ -46,7 +46,7 @@ while True:
       print(f"Temp_F:{temp_f:.2f}", f"Humidity:{hum:.2f}", f"FeelsLike_F:{heatIndex:.2f}")
       #print(pres_raw)
       #pressure is commented out because it messes up the scaling on Thonny's built in visualizer; you can uncomment it if you want to see the pressure
-      #additionally, the units for humidity are hPa (not printed b/c doing so would, again, mess up Thonny's built in visualizer
+      #additionally, the units for humidity are % (not printed b/c doing so would, again, mess up Thonny's built in visualizer
       
       sleep(2)
       
